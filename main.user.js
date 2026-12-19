@@ -6,7 +6,7 @@
 // @author       鬼影233, Honoka55
 // @match        *.huijiwiki.com/*
 // @icon         https://av.huijiwiki.com/site_avatar_www_l.png
-// @license      MIT
+// @license      MITNC-1.0
 // @supportURL   https://github.com/gui-ying233/huijiHistory/issues
 // ==/UserScript==
 
